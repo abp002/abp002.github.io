@@ -6,8 +6,11 @@ orden: 7
 estado: funcionando
 stack: [Bash, Python, Claude Code, jq]
 metrica:
-  valor: "823"
-  que: verificaciones al cerrar turno en 26 proyectos desde agosto; 35 bloquearon por rojo
+  valor: "1.970"
+  que: verificaciones al cerrar turno desde agosto; 151 dieron rojo y el turno no se cerró
+portada:
+  imagen: /proyectos/claude-qa/poster.webp
+  clip: /proyectos/claude-qa/clip.mp4
 visibilidad: publico
 borrador: false
 ---
@@ -44,5 +47,5 @@ verificación en rojo y se decide qué merece test y qué no.
 
 - Lo primero que revisó `/focus` fue el propio plugin: veinte defectos reales,
   todos corregidos.
-- Desde agosto, 823 verificaciones en 26 proyectos; 35 devolvieron el turno
+- Desde agosto, 1.970 verificaciones; 151 dieron rojo y devolvieron el turno
   al agente. Mediana de 3 s por verificación.

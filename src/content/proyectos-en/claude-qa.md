@@ -1,8 +1,11 @@
 ---
 tagline: "A Claude Code plugin that sets other agents to break what the first one just wrote, and only lets through the failures they can reproduce."
 metrica:
-  valor: "823"
-  que: end-of-turn checks across 26 projects since August; 35 blocked on red
+  valor: "1,970"
+  que: end-of-turn checks since August; 151 came back red and the turn stayed open
+portada:
+  imagen: /proyectos/claude-qa/poster-en.webp
+  clip: /proyectos/claude-qa/clip-en.mp4
 ---
 
 ## Summary
@@ -37,5 +40,5 @@ decides what deserves a test and what doesn't.
 
 - The first thing `/focus` reviewed was the plugin itself: twenty real
   defects, all fixed.
-- Since August, 823 checks across 26 projects; 35 handed the turn back to the
-  agent. Median of 3 s per check.
+- Since August, 1,970 checks; 151 came back red and handed the turn back to
+  the agent. Median of 3 s per check.
