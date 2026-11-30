@@ -10,8 +10,8 @@ metrica:
   valor: "0 de 60"
   que: casos revisados en los que un medio copiaba a otro; los dos habían recibido el mismo texto
 portada:
-  imagen: /proyectos/churnalismo/poster.webp
-  clip: /proyectos/churnalismo/clip.mp4
+  imagen: /proyectos/churnalismo/poster-claro.webp
+  clip: /proyectos/churnalismo/clip-claro.mp4
 visibilidad: publico
 enlaces:
   repo: https://github.com/abp002/churnalismo
