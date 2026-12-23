@@ -35,7 +35,7 @@ export const experiencia: Record<Idioma, Experiencia[]> = {
     {
       empresa: 'Win Innovación',
       cargo: 'Desarrollador de software en prácticas',
-      periodo: 'MAR 2026 — MAY 2026',
+      periodo: 'FEB 2026 — MAY 2026',
       puntos: [],
     },
   ],
@@ -55,7 +55,7 @@ export const experiencia: Record<Idioma, Experiencia[]> = {
     {
       empresa: 'Win Innovación',
       cargo: 'Software developer intern',
-      periodo: 'MAR 2026 — MAY 2026',
+      periodo: 'FEB 2026 — MAY 2026',
       puntos: [],
     },
   ],

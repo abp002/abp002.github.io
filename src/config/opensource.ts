@@ -23,47 +23,35 @@ export const openSource: RepoAbierto[] = [
     repo: 'symfony/*',
     lenguaje: 'PHP',
     frase: {
-      es: 'Correcciones, traducciones y documentación.',
-      en: 'Fixes, translations and documentation.',
+      es: 'Correcciones en el núcleo, Symfony AI y Symfony UX, y documentación.',
+      en: 'Fixes in the core, Symfony AI and Symfony UX, and documentation.',
     },
   },
-  // DuckDB cierra los PR externos y mete sus commits en un PR combinado:
-  // la prueba son mis commits en la rama de la 2.0, no mis PR (cerrados).
   {
-    nombre: 'DuckDB',
-    repo: 'duckdb/duckdb',
-    lenguaje: 'C++',
+    nombre: 'PHP',
+    repo: 'php/doc-en',
+    lenguaje: 'Docs',
     frase: {
-      es: 'Correcciones incluidas en la versión 2.0.',
-      en: 'Fixes included in version 2.0.',
-    },
-    enlace: 'https://github.com/duckdb/duckdb/commits/v2.0-cyanoptera/?author=abp002',
-  },
-  {
-    nombre: 'FreshRSS',
-    repo: 'FreshRSS/FreshRSS',
-    lenguaje: 'PHP',
-    frase: {
-      es: 'La exportación pasa de 189 MB a 8 MB de memoria.',
-      en: 'Export memory use down from 189 MB to 8 MB.',
+      es: 'Documentación oficial: errores y valores de retorno de las funciones.',
+      en: 'Official documentation: errors and return values of functions.',
     },
   },
   {
-    nombre: 'career-ops',
-    repo: 'career-ops-hq/career-ops',
-    lenguaje: 'Node.js',
-    frase: {
-      es: 'La experiencia del CV generado sale siempre en orden; documentación.',
-      en: 'The generated CV always lists experience in order; documentation.',
-    },
-  },
-  {
-    nombre: 'dbdelve',
-    repo: 'ShayanAbbas1/dbdelve',
+    nombre: 'Apache DataFusion',
+    repo: 'apache/datafusion',
     lenguaje: 'Rust',
     frase: {
-      es: 'Ir a una columna por nombre, y ocultar y fijar columnas.',
-      en: 'Jump to a column by name, and hide and pin columns.',
+      es: 'Correcciones en joins y el optimizador.',
+      en: 'Fixes in joins and the optimizer.',
+    },
+  },
+  {
+    nombre: 'API Platform',
+    repo: 'api-platform/core',
+    lenguaje: 'PHP',
+    frase: {
+      es: 'Correcciones en OpenAPI y JSON Schema.',
+      en: 'Fixes in OpenAPI and JSON Schema.',
     },
   },
 ];
